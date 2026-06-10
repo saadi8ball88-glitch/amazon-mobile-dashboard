@@ -27,11 +27,7 @@ selected_sentiment = st.sidebar.selectbox(
 
 @st.cache_data
 def load_data():
-    df = pd.read_csv(
-        "amazon_reviews_us_Mobile_Apps_v1_00.tsv",
-        sep="\t",
-        nrows=50000
-    )
+    df = pd.read_csv("amazon_reviews_sample.csv")
     return df
 
 df = load_data()
